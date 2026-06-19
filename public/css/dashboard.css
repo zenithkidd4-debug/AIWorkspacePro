@@ -1,0 +1,115 @@
+/* ===============================
+   AI Workspace Pro Dashboard
+================================ */
+
+:root{
+    --primary:#7c3aed;
+    --secondary:#8b5cf6;
+    --bg:#0f172a;
+    --card:rgba(255,255,255,.08);
+    --text:#f8fafc;
+    --border:rgba(255,255,255,.15);
+}
+
+body{
+    margin:0;
+    font-family:Arial,Helvetica,sans-serif;
+    background:linear-gradient(135deg,#0f172a,#1e293b,#312e81);
+    color:var(--text);
+    min-height:100vh;
+}
+
+.sidebar{
+    position:fixed;
+    left:0;
+    top:0;
+    width:240px;
+    height:100%;
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(18px);
+    border-right:1px solid var(--border);
+    padding:25px;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+    margin-bottom:40px;
+}
+
+.menu a{
+    display:block;
+    text-decoration:none;
+    color:white;
+    padding:12px;
+    border-radius:10px;
+    margin-bottom:10px;
+    transition:.3s;
+}
+
+.menu a:hover{
+    background:var(--primary);
+}
+
+.main{
+    margin-left:260px;
+    padding:30px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:var(--card);
+    backdrop-filter:blur(15px);
+    border:1px solid var(--border);
+    border-radius:20px;
+    padding:25px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.card h2{
+    margin:0;
+    font-size:34px;
+}
+
+.card p{
+    margin-top:10px;
+    color:#cbd5e1;
+}
+
+.section{
+    margin-top:40px;
+}
+
+.panel{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:20px;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+.sidebar{
+    position:relative;
+    width:100%;
+    height:auto;
+}
+
+.main{
+    margin-left:0;
+}
+
+.cards{
+    grid-template-columns:1fr;
+}
+
+}
